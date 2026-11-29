@@ -4,7 +4,7 @@ slug: meet-shani-shell
 date: '2026-11-13'
 tag: 'Ecosystem'
 cover: /assets/images/blog/meet-shani-shell.webp
-excerpt: 'Sign in without typing, one launcher for everything, 39 apps of its own, your phone built in, a desktop you can drive by keyboard, touch or game controller — and Chronoa, an assistant on your own computer that asks before it acts. What it does, and what it does not do yet.'
+excerpt: 'Sign in without typing, one launcher for everything, desktop apps of its own, your phone built in, a desktop you can drive by keyboard, touch or game controller — and Chronoa, an assistant on your own computer that asks before it acts. What it does, and what it does not do yet.'
 author: 'Shrinivas Vishnu Kumbhar'
 author_role: 'Founder & Lead Developer, Shani OS'
 author_bio: 'Shrinivas is a cloud expert, DevOps engineer, and creator of Shani OS.'
@@ -16,7 +16,9 @@ readTime: '8 min'
 series: 'Shani OS Deep Dives'
 ---
 
-Shani Shell is the desktop of Shani OS's niri edition — the bar, the dock, the launcher, the lock and sign-in screens, Quick Settings, notifications and 39 apps, built on the [niri](https://github.com/YaLTeR/niri) scrolling compositor with [Quickshell](https://quickshell.org).
+> For the latest ISO, updated screenshots, and changes to the keyboard and compact layouts, see the [November Niri release](/post/2026-11-29-niri-release). The tour below shows the earlier development session.
+
+Shani Shell is the desktop of Shani OS's niri edition — the bar, the dock, the launcher, the lock and sign-in screens, Quick Settings, notifications and desktop apps, built on the [niri](https://github.com/YaLTeR/niri) scrolling compositor with [Quickshell](https://quickshell.org).
 
 One rule runs through all of it: **everything is a click or a glance away.** You pick settings from choices instead of typing values you would have to know, you sign in without typing a password, and when you are not using it, the desktop costs almost nothing.
 
@@ -60,7 +62,7 @@ One launcher (**Super + Space**) finds apps, open windows, files and the words i
 
 ![Lens reads part of the screen](/assets/images/blog/meet-shani-shell/lens.gif)
 
-## 39 apps of its own
+## desktop apps of its own
 
 A fresh install is complete without a single download: Files, Text Editor, Media Player (it picks up where you left off, and shrinks to a mini player), Image Viewer, a Document Viewer for PDFs, e-books, comics and DjVu that also fills in PDF forms, Photos, Archive Manager, Calculator, Calendar, Tasks, Clocks, Weather, Notes, Maps with directions, Translate, Camera, Voice Recorder, Characters, Fonts, Disk Usage, Document Scanner, System Monitor, Logs, an Authenticator, Nearby Share (LocalSend), a Converter, a PDF Signer, a Video Trimmer, a Kundali — and Settings. They share one look and one launcher, and open your files by default.
 

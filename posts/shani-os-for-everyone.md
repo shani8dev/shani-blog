@@ -68,11 +68,11 @@ Every machine in a fleet pulls from the same GPG-signed, SHA256-verified image �
 
 ## Choosing Your Edition
 
-**GNOME Edition** (~5.4 GB) — work, study, Windows/macOS switchers, OEM deployments. Clean, focused interface. Vivaldi Browser and OnlyOffice pre-installed.
+- **GNOME** is a focused desktop for work and everyday use.
+- **KDE Plasma** offers a customizable desktop with Steam, Heroic, and other gaming tools.
+- **Niri** includes Shani Shell, a scrolling desktop with its own launcher, Settings, and apps. See the [November Niri release](/post/2026-11-29-niri-release) for screenshots.
 
-**KDE Plasma Edition** (~7.6 GB) — gamers and power users. Complete gaming stack pre-installed. Fully customisable desktop. virt-manager for VMs.
-
-Both editions include: the full immutable architecture, all security features, all app ecosystems (Flatpak, Snap, Nix, AppImage, Distrobox, Podman), and zero telemetry.
+All three share the same system update and rollback model. See the [downloads page](https://downloads.shani.dev/) for current ISO sizes and channels.
 
 **System requirements:** UEFI firmware, 64-bit x86 CPU, 4 GB RAM (8 GB recommended), 32 GB storage (64 GB recommended). NVIDIA, AMD, and Intel graphics all work at first boot.
 

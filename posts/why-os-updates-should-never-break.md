@@ -132,7 +132,7 @@ The worst case is: reboot to undo it. That is a level of reliability that, until
 
 ## Getting Started
 
-Shani OS ships two desktop editions today: GNOME for a clean, focused desktop suitable for work and switchers, and KDE Plasma for power users and gaming, with Steam, Proton, Heroic, MangoHud, and a kernel tuned for low-latency gaming — all pre-installed. A third desktop edition (COSMIC) is on the way, alongside a headless server profile that already exists as a buildable image.
+The [downloads page](https://downloads.shani.dev/) offers GNOME for work and everyday use, KDE Plasma for gaming and customization, and Niri with Shani Shell. See the [November Niri release](/post/2026-11-29-niri-release) for the desktop tour.
 
 Every edition is free, open source, and requires no account.
 

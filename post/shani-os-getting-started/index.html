@@ -237,11 +237,13 @@
       <div class="post-body"><p>This guide walks through the complete process of getting Shani OS running — from choosing the right ISO to configuring your system for daily use. It assumes no prior knowledge of immutable Linux. The full technical reference lives at <a href="https://docs.shani.dev">docs.shani.dev</a>; this guide focuses on the practical steps.</p>
 <hr>
 <h2 id="choosing-your-edition">Choosing Your Edition</h2>
-<p>There are two desktop editions shipping today, with a third (COSMIC) announced. All are free, open source, and include the same underlying architecture.</p>
-<p><strong>GNOME Edition</strong> (~5.4 GB) is the right choice for most people — Windows and macOS switchers, office work, students, and OEM deployments. Clean, focused interface. All essential apps pre-installed including Vivaldi Browser and OnlyOffice.</p>
-<p><strong>KDE Plasma Edition</strong> (~7.6 GB) is the right choice for gamers and power users. The complete gaming stack (Steam, Proton, Heroic Games Launcher, Lutris, MangoHud) is pre-installed and configured. Fully customisable desktop. Full KDE productivity suite including Okular, Kate, and Gwenview. virt-manager for virtual machines.</p>
-<p><strong>COSMIC Edition</strong> (announced) targets keyboard-driven users who want System76's Rust-built desktop: tiling-first workflow, COSMIC Terminal/Files/Settings, MissionCenter for system monitoring, and the same core app set (Vivaldi, OnlyOffice, Warehouse, Flatseal, Pods, BoxBuddy). It arrives via the same signed-image pipeline.</p>
-<p>If you are unsure: start with GNOME. You can always install KDE apps on GNOME or switch later.</p>
+<p>The <a href="https://downloads.shani.dev/">downloads page</a> lists Stable and Latest ISOs for three desktop editions.</p>
+<ul>
+<li><strong>GNOME</strong> offers a focused desktop for work and everyday use.</li>
+<li><strong>KDE Plasma</strong> offers a customizable desktop and a gaming stack that includes Steam and Heroic.</li>
+<li><strong>Niri</strong> includes <a href="/post/meet-shani-shell">Shani Shell</a>, with scrolling workspaces, its own desktop apps, and Chronoa integration. See the <a href="/post/2026-11-29-niri-release">November Niri release</a> for screenshots and changes.</li>
+</ul>
+<p>If you're unsure, start with GNOME.</p>
 <hr>
 <h2 id="before-you-download">Before You Download</h2>
 <p><strong>Check your system meets the requirements:</strong></p>
@@ -264,22 +266,14 @@
 <p>Full pre-installation checklist: <a href="https://docs.shani.dev/doc/install/pre-install">docs.shani.dev — Pre-Installation</a>.</p>
 <hr>
 <h2 id="download-and-verify">Download and Verify</h2>
-<p>Download from <a href="https://shani.dev">shani.dev</a> or directly:</p>
-<ul>
-<li><strong>GNOME Edition</strong>: <a href="https://downloads.shani.dev/gnome/20260518/signed_shanios-gnome-2026.05.18-x86_64.iso">Download ISO</a></li>
-<li><strong>KDE Plasma Edition</strong>: <a href="https://downloads.shani.dev/plasma/20260518/signed_shanios-plasma-2026.05.18-x86_64.iso">Download ISO</a></li>
-</ul>
-<p>Always verify before writing. Place the <code>.iso</code>, <code>.sha256</code>, and <code>.asc</code> files in the same directory, then:</p>
-<pre><code class="language-bash"># Verify checksum
-sha256sum -c signed_shanios-gnome-2026.05.18-x86_64.iso.sha256
+<p>Choose your edition and channel on the <a href="https://downloads.shani.dev/">downloads page</a>. It shows the current ISO, checksum, signature, and the commands for that filename.</p>
+<p>Before writing to USB, put all three files in one directory. Set <code>iso</code> to the exact name of the ISO you downloaded, then run:</p>
+<pre><code class="language-bash">iso='signed_shanios-EDITION-YYYY.MM.DD-x86_64.iso'
+sha256sum -c &quot;$iso.sha256&quot;
 
-# Import signing key (once)
 gpg --keyserver keys.openpgp.org --recv-keys 7B927BFFD4A9EAAA8B666B77DE217F3DA8014792
-
-# Verify signature
-gpg --verify signed_shanios-gnome-2026.05.18-x86_64.iso.asc \
-    signed_shanios-gnome-2026.05.18-x86_64.iso</code></pre>
-<p>Both should report OK / Good signature. If not, re-download.</p>
+gpg --verify &quot;$iso.asc&quot; &quot;$iso&quot;</code></pre>
+<p>Continue only after both checks pass.</p>
 <hr>
 <h2 id="write-to-usb">Write to USB</h2>
 <p><strong>Recommended for all platforms:</strong> <a href="https://etcher.balena.io">Balena Etcher</a> — select ISO, select USB, flash.</p>
@@ -289,7 +283,7 @@ gpg --verify signed_shanios-gnome-2026.05.18-x86_64.iso.asc \
 lsblk
 
 # Write (replace /dev/sdX with your USB device — double-check this!)
-sudo dd bs=4M if=signed_shanios-gnome-2026.05.18-x86_64.iso \
+sudo dd bs=4M if=&quot;$iso&quot; \
     of=/dev/sdX status=progress oflag=sync</code></pre>
 <blockquote><strong>Do not use Ventoy.</strong> Ventoy's ISO mounting method conflicts with the Shani OS bootloader.</blockquote>
 <hr>
@@ -299,11 +293,11 @@ sudo dd bs=4M if=signed_shanios-gnome-2026.05.18-x86_64.iso \
 <ol>
 <li>Language and keyboard layout</li>
 <li>Timezone</li>
-<li>Disk selection (use automatic partitioning unless you need custom setup)</li>
+<li>Disk selection (use a dedicated drive and confirm the target before proceeding)</li>
 <li>Encryption — <strong>enable LUKS2 if this is a laptop</strong> (highly recommended)</li>
-<li>User account creation</li>
+<li>First-boot setup and account creation after the installed system starts</li>
 </ol>
-<p>Installation takes 10–15 minutes. The installer creates all Btrfs subvolumes, extracts the system image, builds both Unified Kernel Images, and registers the UEFI boot entry automatically.</p>
+<p>Installation time depends on the drive and the machine. The installer creates all Btrfs subvolumes, extracts the system image, builds both Unified Kernel Images, and registers the UEFI boot entry automatically.</p>
 <p>When prompted, remove the USB drive and reboot.</p>
 <hr>
 <h2 id="first-boot">First Boot</h2>
@@ -329,7 +323,7 @@ nix-channel --update</code></pre>
 <pre><code class="language-bash">sudo shani-deploy -r
 # Then reboot</code></pre>
 <h3 id="4-install-your-apps">4. Install your apps</h3>
-<p>Flatpak is the primary way to install GUI applications. Both editions ship with Warehouse (the Flatpak manager) and Flatseal (Flatpak permissions editor) pre-installed. From the terminal:</p>
+<p>Flatpak is the primary way to install GUI applications. You can manage apps from a graphical software manager or install them from the terminal. Niri includes Shani Shell’s Software app. From the terminal:</p>
 <pre><code class="language-bash"># Install apps from Flathub
 flatpak install flathub com.spotify.Client
 flatpak install flathub com.visualstudio.code

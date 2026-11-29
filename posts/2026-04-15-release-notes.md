@@ -21,7 +21,7 @@ updated: 2026-08-24
 keywords: 'shani os, immutable linux, arch linux, gnome 50, kde plasma 6, release notes, shani-deploy, btrfs, atomic update, uki'
 ---
 
-> **Note:** A newer release (2026.05.18) is available from [shani.dev/download](https://shani.dev/#download). This post documents the 2026.04.15 release.
+> This post documents the April 15 release. For current ISOs, visit the [downloads page](https://downloads.shani.dev/).
 
 
 Shani OS **2026.04.15** is now available — two refreshed ISO images, a fixed UEFI installer, and significantly improved `shani-deploy` reliability across interrupted downloads and edge-case boot sequences.
@@ -221,10 +221,7 @@ Update flow: download to inactive slot → verify checksum + signature → snaps
 
 ## Download
 
-- **GNOME Edition** (~5.4 GB): [Download ISO (2026.05.18)](https://downloads.shani.dev/gnome/20260518/signed_shanios-gnome-2026.05.18-x86_64.iso)
-- **KDE Plasma Edition** (~7.6 GB): [Download ISO (2026.05.18)](https://downloads.shani.dev/plasma/20260518/signed_shanios-plasma-2026.05.18-x86_64.iso)
-
-Or visit [shani.dev](https://shani.dev) for links, torrent files, and verification instructions.
+For current GNOME, KDE Plasma, and Niri ISOs, use the [downloads page](https://downloads.shani.dev/). The examples below refer to the April 15 release described in this post.
 
 ---
 

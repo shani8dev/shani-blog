@@ -234,7 +234,7 @@
           <span class="meta-info">Shrinivas Vishnu Kumbhar · 2026-04-15 · 8 min</span>
         </div>
       </header>
-      <div class="post-body"><blockquote><strong>Note:</strong> A newer release (2026.05.18) is available from <a href="https://shani.dev/#download">shani.dev/download</a>. This post documents the 2026.04.15 release.</blockquote>
+      <div class="post-body"><blockquote>This post documents the April 15 release. For current ISOs, visit the <a href="https://downloads.shani.dev/">downloads page</a>.</blockquote>
 <p>Shani OS <strong>2026.04.15</strong> is now available — two refreshed ISO images, a fixed UEFI installer, and significantly improved <code>shani-deploy</code> reliability across interrupted downloads and edge-case boot sequences.</p>
 <blockquote>🗓️ <strong>Release Date:</strong> April 15, 2026 🧱 <strong>Base:</strong> Arch Linux (rolling) with a read-only root filesystem 🔁 <strong>Update model:</strong> Atomic blue/green updates via <code>shani-deploy</code></blockquote>
 <p>New to Shani OS? Start with <a href="/post/why-os-updates-should-never-break">Why Your OS Update Should Never Break Your Computer</a> for context on the design philosophy, then <a href="/post/shani-os-architecture-deep-dive">The Architecture Behind Shani OS</a> for the technical detail. For everyday usage and use-case guidance, see <a href="/post/shani-os-for-everyone">Shani OS for Everyone</a>. Full documentation lives at <a href="https://docs.shani.dev">docs.shani.dev</a>.</p>
@@ -316,11 +316,7 @@ shanios-green → @green subvolume  (standby slot)</code></pre>
 <p>Update flow: download to inactive slot → verify checksum + signature → snapshot old slot → extract new image → generate signed UKI → switch bootloader default → reboot → 15-second startup check confirms success. If the new slot fails to boot three times, systemd-boot automatically falls back.</p>
 <hr>
 <h2 id="download">Download</h2>
-<ul>
-<li><strong>GNOME Edition</strong> (~5.4 GB): <a href="https://downloads.shani.dev/gnome/20260518/signed_shanios-gnome-2026.05.18-x86_64.iso">Download ISO (2026.05.18)</a></li>
-<li><strong>KDE Plasma Edition</strong> (~7.6 GB): <a href="https://downloads.shani.dev/plasma/20260518/signed_shanios-plasma-2026.05.18-x86_64.iso">Download ISO (2026.05.18)</a></li>
-</ul>
-<p>Or visit <a href="https://shani.dev">shani.dev</a> for links, torrent files, and verification instructions.</p>
+<p>For current GNOME, KDE Plasma, and Niri ISOs, use the <a href="https://downloads.shani.dev/">downloads page</a>. The examples below refer to the April 15 release described in this post.</p>
 <hr>
 <h2 id="verify">Verify</h2>
 <pre><code class="language-bash"># 1. Verify checksum
