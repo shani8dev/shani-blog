@@ -753,6 +753,7 @@ display: block;
 .post-cover--img::before { display: none; }
 .post-cover__img {
 width: 100%;
+aspect-ratio: auto 1200 / 630;
 height: auto;  /* natural height — never clips the bottom */
 max-height: 520px;
 object-fit: cover;

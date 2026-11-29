@@ -5,13 +5,13 @@
     <link>https://blog.shani.dev/</link>
     <description>Engineering breakdowns, release notes, and stories from the team building India's immutable Linux OS.</description>
     <language>en-IN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:17:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:26:03 GMT</lastBuildDate>
     <atom:link href="https://blog.shani.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Shanios November release: Shani Shell on Niri</title>
       <link>https://blog.shani.dev/post/2026-11-29-niri-release/</link>
       <guid isPermaLink="true">https://blog.shani.dev/post/2026-11-29-niri-release/</guid>
-      <description>Try the November 29 Niri ISO. See the first-boot wizard, a desktop that adapts to smaller screens, a revamped on-screen keyboard, and the new Chronoa terminal client.</description>
+      <description>See Shani Shell’s Quick Settings sidebar, Layout Switcher, Ring, and on-screen keyboard on desktop and phone-sized screens. Includes a first-boot capture from the November 29 Niri ISO.</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <category>Release</category>
       <author>Shrinivas Kumbhar</author>

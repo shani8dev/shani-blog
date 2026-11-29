@@ -1,11 +1,11 @@
 ---
 slug: 2026-11-29-niri-release
 title: 'Shanios November release: Shani Shell on Niri'
-excerpt: 'Try the November 29 Niri ISO. See the first-boot wizard, a desktop that adapts to smaller screens, a revamped on-screen keyboard, and the new Chronoa terminal client.'
+excerpt: 'See Shani Shell’s Quick Settings sidebar, Layout Switcher, Ring, and on-screen keyboard on desktop and phone-sized screens. Includes a first-boot capture from the November 29 Niri ISO.'
 date: '2026-11-29'
 tag: 'Release'
 readTime: '5 min'
-cover: /assets/images/blog/2026-11-29-niri-release.webp
+cover: /assets/images/blog/2026-11-29-niri-release/sidebar-cover.webp
 series: 'Shani OS Releases'
 author: 'Shrinivas Vishnu Kumbhar'
 author_role: 'Founder & Lead Developer, Shani OS'
@@ -18,35 +18,43 @@ featured: true
 draft: false
 ---
 
-The **November 29 Niri ISO** is available on the **Latest** channel. This build puts Shani Shell, the desktop we build on Niri and Quickshell, front and center. The biggest changes are things you can feel on a small screen. Media controls fit better, layout previews stay reachable, and you can switch languages or open emoji directly from the on-screen keyboard.
+The **November 29 Niri ISO** is available on the **Latest** channel. Shani Shell is the desktop we build on Niri and Quickshell. The desktop, phone, and keyboard screenshots below are fresh captures from Shani Shell development sessions. The first-boot screenshot comes from the signed ISO.
 
-Choose [Niri on the downloads page](https://downloads.shani.dev/#niri) and select **Latest** for this build. The **Stable** channel carries the November 15 Niri ISO at the time of publication. GNOME and KDE Plasma are also available.
+[Download the November 29 Niri ISO](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso) · [SHA-256](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso.sha256) · [GPG signature](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso.asc)
 
-![Shani Shell running on Niri with its top bar, dock, and Saturn wallpaper](/assets/images/blog/2026-11-29-niri-release/shanios-desktop.webp)
+For the current Stable and Latest builds of Niri, GNOME, and KDE Plasma, use the [downloads page](https://downloads.shani.dev/).
 
-*Shani Shell running in a development session captured for this release.*
+## Quick Settings and layouts
 
-## A desktop that fits the screen
+The cover shows the **Quick Settings sidebar** on a desktop. Open it with **Super + ,** for brightness, volume, screen capture, power, and other controls. On a phone-sized screen it opens as a shade from the top.
 
-Open the launcher with **Super + Space** to find apps, files, actions, and simple calculations. Shani Shell also includes Files with Quick Look, a document viewer, Media Player, and Settings. On short screens, panels and dialogs now make better use of the space. The layout switcher keeps previews within reach, and Media Player keeps playback controls available on narrow displays.
+Open **Screen and layout** to preview a layout before applying it. The November changes keep the layout previews reachable on short screens and make more room for app controls in narrow windows. See the [compact layout changes](https://github.com/shani8dev/shani-shell/commit/66ccfd6).
 
-![Shani Files showing the home folder and the places sidebar](/assets/images/blog/2026-11-29-niri-release/shanios-files.webp)
+![The desktop Layout Switcher with layout previews and the Use this layout button](/assets/images/blog/2026-11-29-niri-release/layout-switcher.webp)
 
-*Files at 1920 × 1080 in a Shani Shell development session.*
+![At 412 × 915, Quick Settings fills the screen and the Layout Switcher shows Phone and Touch options](/assets/images/blog/2026-11-29-niri-release/phone-sidebar-layout.webp)
 
-![Shani Settings showing personalization options in a narrow phone layout](/assets/images/blog/2026-11-29-niri-release/shanios-phone.webp)
+## Find things and act from where you are
 
-*Settings at 412 × 915 in a Shani Shell development session. This demonstrates the layout at that size.*
+**Super + Space** opens the launcher. Search apps, files, actions, and clipboard history, or type a conversion like `5 km in miles`. Files also supports Quick Look. Press **Space** on a file to preview it.
 
-The on-screen keyboard brings language and keyboard layout switching, emoji, and clipboard access into the keyboard itself. Try **Super + .** for emoji on a hardware keyboard. See the [compact layout changes](https://github.com/shani8dev/shani-shell/commit/66ccfd6) and [keyboard changes](https://github.com/shani8dev/shani-shell/commit/ebe82d0).
+![The launcher converting 5 km to miles](/assets/images/blog/2026-11-29-niri-release/launcher.webp)
+
+**Super + X** opens the **Ring**, a menu around the pointer for media, windows, apps, and tools such as Lens. Lens can read text from a region you select.
+
+![The Ring open at the pointer with actions arranged around its center](/assets/images/blog/2026-11-29-niri-release/ring.webp)
+
+## Languages and emoji on the keyboard
+
+Change language or keyboard layout from the on-screen keyboard, or open its emoji and clipboard pages. Press **Super + .** to open emoji from a hardware keyboard. See the [keyboard changes](https://github.com/shani8dev/shani-shell/commit/ebe82d0).
+
+![Close-ups of the keyboard in Hindi and its emoji picker](/assets/images/blog/2026-11-29-niri-release/phone-keyboard-emoji.webp)
 
 ## From first boot to your account
 
 Choose your language and keyboard, configure the system, create your account, and review the Chronoa choices before finishing setup. The welcome screen includes controls for large text, high contrast, and the screen reader. Niri’s settings now include the update, storage, and boot controls users previously reached through Cassini on this edition.
 
-![The Shanios welcome screen from the November 29 Niri ISO, with language and accessibility controls](/assets/images/blog/2026-11-29-niri-release/niri-20261129-setup.webp)
-
-*Captured after installing and booting the signed November 29 ISO in a UEFI VM.*
+![First setup after installing the signed November 29 Niri ISO in a UEFI VM](/assets/images/blog/2026-11-29-niri-release/niri-20261129-setup.webp)
 
 The VM run verified installation and showed the welcome screen. The remaining first-login and desktop release checks are tracked separately. See the [ISO test run](https://github.com/shani8dev/shani-builder/actions/runs/46291851287).
 
