@@ -5,13 +5,22 @@
     <link>https://blog.shani.dev/</link>
     <description>Engineering breakdowns, release notes, and stories from the team building India's immutable Linux OS.</description>
     <language>en-IN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:26:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:22:35 GMT</lastBuildDate>
     <atom:link href="https://blog.shani.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Shanios November release: Shani Shell on Niri</title>
       <link>https://blog.shani.dev/post/2026-11-29-niri-release/</link>
       <guid isPermaLink="true">https://blog.shani.dev/post/2026-11-29-niri-release/</guid>
       <description>See Shani Shell’s Quick Settings sidebar, Layout Switcher, Ring, and on-screen keyboard on desktop and phone-sized screens. Includes a first-boot capture from the November 29 Niri ISO.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Release</category>
+      <author>Shrinivas Kumbhar</author>
+    </item>
+    <item>
+      <title>Shanios 2026.11.29 — Release Notes</title>
+      <link>https://blog.shani.dev/post/2026-11-29-release-notes/</link>
+      <guid isPermaLink="true">https://blog.shani.dev/post/2026-11-29-release-notes/</guid>
+      <description>The 2026.11.29 stable release is live for Niri, Plasma, and GNOME: a fuller Kundali Panchang window, an East Indian chart style, a smaller base image, KeePassXC, and Chronoa split into three packages.</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <category>Release</category>
       <author>Shrinivas Kumbhar</author>
@@ -447,15 +456,6 @@
       <description>How to use Distrobox to run any Linux distribution inside Shani OS — full pacman, apt, dnf, AUR helpers, and GUI apps — without touching the immutable host OS. With BoxBuddy for graphical management.</description>
       <pubDate>Mon, 20 Apr 2026 00:00:00 GMT</pubDate>
       <category>Ecosystem</category>
-      <author>Shrinivas Kumbhar</author>
-    </item>
-    <item>
-      <title>Migrating to Shani OS from Ubuntu, Fedora, or Arch — A Practical Guide</title>
-      <link>https://blog.shani.dev/post/migrating-to-shani-os/</link>
-      <guid isPermaLink="true">https://blog.shani.dev/post/migrating-to-shani-os/</guid>
-      <description>A workflow-by-workflow migration guide for users coming from traditional mutable Linux distributions. Every pacman, apt, and dnf habit has a clean equivalent on Shani OS — here is the full map.</description>
-      <pubDate>Sun, 19 Apr 2026 00:00:00 GMT</pubDate>
-      <category>Migration</category>
       <author>Shrinivas Kumbhar</author>
     </item>
   </channel>
