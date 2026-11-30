@@ -30,11 +30,11 @@
   {
     "slug": "2026-11-29-release-notes",
     "title": "Shanios 2026.11.29 Stable: What Changed",
-    "excerpt": "A new installer flow, trial boot recovery, a more adaptable Shani Shell, updated Saturn theming, and the Chronoa terminal client. See what shipped in Niri, KDE Plasma, and GNOME.",
+    "excerpt": "What has changed in Shanios since May, from differential updates and home snapshots to the new Niri desktop, Cassini controls, and Chronoa. See what ships in November Stable.",
     "date": "2026-11-29",
     "updated": "2026-11-30",
     "tag": "Release",
-    "readTime": "7 min",
+    "readTime": "9 min",
     "paywalled": false,
     "cover": "/assets/images/blog/2026-11-29-release-notes.webp",
     "series": "Shani OS Releases",
