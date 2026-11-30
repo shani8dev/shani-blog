@@ -5,7 +5,7 @@
     <link>https://blog.shani.dev/</link>
     <description>Engineering breakdowns, release notes, and stories from the team building India's immutable Linux OS.</description>
     <language>en-IN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:22:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:42:02 GMT</lastBuildDate>
     <atom:link href="https://blog.shani.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Shanios November release: Shani Shell on Niri</title>
@@ -17,11 +17,12 @@
       <author>Shrinivas Kumbhar</author>
     </item>
     <item>
-      <title>Shanios 2026.11.29 — Release Notes</title>
+      <title>Shanios 2026.11.29 Stable: What Changed</title>
       <link>https://blog.shani.dev/post/2026-11-29-release-notes/</link>
       <guid isPermaLink="true">https://blog.shani.dev/post/2026-11-29-release-notes/</guid>
-      <description>The 2026.11.29 stable release is live for Niri, Plasma, and GNOME: a fuller Kundali Panchang window, an East Indian chart style, a smaller base image, KeePassXC, and Chronoa split into three packages.</description>
+      <description>A new installer flow, trial boot recovery, a more adaptable Shani Shell, updated Saturn theming, and the Chronoa terminal client. See what shipped in Niri, KDE Plasma, and GNOME.</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
       <category>Release</category>
       <author>Shrinivas Kumbhar</author>
     </item>

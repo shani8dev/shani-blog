@@ -234,7 +234,7 @@
           <span class="meta-info">Shrinivas Vishnu Kumbhar · 2026-11-29 · 5 min</span>
         </div>
       </header>
-      <div class="post-body"><p>The <strong>November 29 Niri ISO</strong> is available on the <strong>Latest</strong> channel. Shani Shell is the desktop we build on Niri and Quickshell. The desktop, phone, and keyboard screenshots below are fresh captures from Shani Shell development sessions. The first-boot screenshot comes from the signed ISO.</p>
+      <div class="post-body"><p>The <strong>November 29 Niri ISO</strong> is available on <strong>Stable</strong>. See the <a href="/post/2026-11-29-release-notes">full release notes</a> for changes across all three editions. Shani Shell is the desktop we build on Niri and Quickshell. The desktop, phone, and keyboard screenshots below come from development sessions. The first-boot screenshot comes from the signed ISO.</p>
 <p><a href="https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso">Download the November 29 Niri ISO</a> · <a href="https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso.sha256">SHA-256</a> · <a href="https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso.asc">GPG signature</a></p>
 <p>For the current Stable and Latest builds of Niri, GNOME, and KDE Plasma, use the <a href="https://downloads.shani.dev/">downloads page</a>.</p>
 <h2 id="quick-settings-and-layouts">Quick Settings and layouts</h2>
@@ -253,7 +253,7 @@
 <h2 id="from-first-boot-to-your-account">From first boot to your account</h2>
 <p>Choose your language and keyboard, configure the system, create your account, and review the Chronoa choices before finishing setup. The welcome screen includes controls for large text, high contrast, and the screen reader. Niri’s settings now include the update, storage, and boot controls users previously reached through Cassini on this edition.</p>
 <p><img src="/assets/images/blog/2026-11-29-niri-release/niri-20261129-setup.webp" alt="First setup after installing the signed November 29 Niri ISO in a UEFI VM" loading="lazy"></p>
-<p>The VM run verified installation and showed the welcome screen. The remaining first-login and desktop release checks are tracked separately. See the <a href="https://github.com/shani8dev/shani-builder/actions/runs/46291851287">ISO test run</a>.</p>
+<p>The screenshot run installed the ISO and captured the welcome screen. A subsequent <a href="https://github.com/shani8dev/shani-builder/actions/runs/46299715426">ISO gate and promotion run</a> completed successfully.</p>
 <h2 id="chronoa-in-the-desktop-and-terminal">Chronoa in the desktop and terminal</h2>
 <p>Open Chronoa with <strong>Super + A</strong> on Shani Shell. You can type, speak, or ask for help with a desktop task. Model choice matters. A configured local model can run inference on your machine, while cloud features can send requests to the services you select.</p>
 <p>Chronoa is now packaged as an engine, a GTK client, and a terminal client. The terminal interface adds a command palette, multiple panes, and prompts for approvals. See the <a href="https://github.com/shani8dev/shani-pkgbuilds/commit/ea35ddfdf023091154c56cd3b63811f1070613c3">package split</a> and <a href="https://github.com/shani8dev/shani-chronoa/commit/91c7bd0">terminal interface changes</a>.</p>

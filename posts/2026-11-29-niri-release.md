@@ -18,7 +18,7 @@ featured: true
 draft: false
 ---
 
-The **November 29 Niri ISO** is available on the **Latest** channel. Shani Shell is the desktop we build on Niri and Quickshell. The desktop, phone, and keyboard screenshots below are fresh captures from Shani Shell development sessions. The first-boot screenshot comes from the signed ISO.
+The **November 29 Niri ISO** is available on **Stable**. See the [full release notes](/post/2026-11-29-release-notes) for changes across all three editions. Shani Shell is the desktop we build on Niri and Quickshell. The desktop, phone, and keyboard screenshots below come from development sessions. The first-boot screenshot comes from the signed ISO.
 
 [Download the November 29 Niri ISO](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso) · [SHA-256](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso.sha256) · [GPG signature](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso.asc)
 
@@ -56,7 +56,7 @@ Choose your language and keyboard, configure the system, create your account, an
 
 ![First setup after installing the signed November 29 Niri ISO in a UEFI VM](/assets/images/blog/2026-11-29-niri-release/niri-20261129-setup.webp)
 
-The VM run verified installation and showed the welcome screen. The remaining first-login and desktop release checks are tracked separately. See the [ISO test run](https://github.com/shani8dev/shani-builder/actions/runs/46291851287).
+The screenshot run installed the ISO and captured the welcome screen. A subsequent [ISO gate and promotion run](https://github.com/shani8dev/shani-builder/actions/runs/46299715426) completed successfully.
 
 ## Chronoa in the desktop and terminal
 
