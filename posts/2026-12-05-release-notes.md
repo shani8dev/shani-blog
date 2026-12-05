@@ -31,7 +31,7 @@ If you last installed on November 29, use the [downloads page](https://downloads
 
 **The system root is read-only.** Apps, settings, and personal files live in separate storage. An update cannot corrupt them, and a broken app cannot corrupt the OS. Nix packages, Flatpaks, and Distrobox containers survive updates in their own layers.
 
-**Private by default.** No account, no email, no telemetry, no crash reporting. The full disk is encrypted with LUKS2, Secure Boot verifies the boot chain, a firewall starts on first boot, and the entire source is public so the claims can be checked rather than trusted.
+**Private by default.** No account, no email, no telemetry, no crash reporting. The full disk is encrypted with LUKS2, Secure Boot verifies the boot chain, and a firewall starts on first boot. The LUKS passphrase prompt is drawn by our own [shani-splash](https://github.com/shani8dev/shani-splash) Plymouth theme, with an on-screen keyboard for touchscreens, so an encrypted install is not keyboard-only. The entire source is public so the claims can be checked rather than trusted.
 
 **It works on ordinary hardware.** Intel, AMD, and NVIDIA drivers ship configured. Wi-Fi, Bluetooth, printers, scanners, fingerprint readers, game controllers, and firmware updates are handled without a weekend of setup.
 
