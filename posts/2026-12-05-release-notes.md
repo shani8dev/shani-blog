@@ -1,12 +1,12 @@
 ---
-slug: 2026-11-29-release-notes
+slug: 2026-12-05-release-notes
 title: 'Shanios 2026.12.05 Stable: What Changed'
 excerpt: 'The December 2026 stable release for Niri, KDE Plasma, and GNOME: an inline Chronoa terminal, destructive tools that ask every time, trash-only deletion, and the history from May carried forward.'
 date: '2026-12-05'
 updated: ''
 tag: 'Release'
 readTime: '12 min'
-cover: /assets/images/blog/2026-11-29-release-notes.webp
+cover: /assets/images/blog/2026-12-05-release-notes.webp
 series: 'Shani OS Releases'
 author: 'Shrinivas Vishnu Kumbhar'
 author_role: 'Founder & Lead Developer, Shani OS'

@@ -9,7 +9,7 @@
 URL: https://blog.shani.dev/post/2026-11-29-niri-release/
 Published: 2026-11-29 · Tag: Release
 
-The **November 29 Niri ISO** is available on **Stable**. See the [full release notes](/post/2026-11-29-release-notes) for changes across all three editions. Shani Shell is the desktop we build on Niri and Quickshell. The desktop, phone, and keyboard screenshots below come from development sessions. The first-boot screenshot comes from the signed ISO.
+The **November 29 Niri ISO** is available on **Stable**. See the [full release notes](/post/2026-12-05-release-notes) for changes across all three editions. Shani Shell is the desktop we build on Niri and Quickshell. The desktop, phone, and keyboard screenshots below come from development sessions. The first-boot screenshot comes from the signed ISO.
 
 [Download the November 29 Niri ISO](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso) · [SHA-256](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso.sha256) · [GPG signature](https://downloads.shani.dev/niri/20261129/signed_shanios-niri-2026.11.29-x86_64.iso.asc)
 
