@@ -5,8 +5,17 @@
     <link>https://blog.shani.dev/</link>
     <description>Engineering breakdowns, release notes, and stories from the team building India's immutable Linux OS.</description>
     <language>en-IN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:11:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:34:09 GMT</lastBuildDate>
     <atom:link href="https://blog.shani.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Shanios 2026.12.05 Stable: An Update You Can Undo</title>
+      <link>https://blog.shani.dev/post/2026-12-05-release-notes/</link>
+      <guid isPermaLink="true">https://blog.shani.dev/post/2026-12-05-release-notes/</guid>
+      <description>A refreshed Stable for Niri, GNOME, and KDE Plasma — with atomic updates, instant rollback, three desktop choices, a local-first assistant, and zero telemetry.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Release</category>
+      <author>Shrinivas Kumbhar</author>
+    </item>
     <item>
       <title>Shanios November release: Shani Shell on Niri</title>
       <link>https://blog.shani.dev/post/2026-11-29-niri-release/</link>
@@ -447,15 +456,6 @@
       <description>How to use Distrobox to run any Linux distribution inside Shani OS — full pacman, apt, dnf, AUR helpers, and GUI apps — without touching the immutable host OS. With BoxBuddy for graphical management.</description>
       <pubDate>Mon, 20 Apr 2026 00:00:00 GMT</pubDate>
       <category>Ecosystem</category>
-      <author>Shrinivas Kumbhar</author>
-    </item>
-    <item>
-      <title>Migrating to Shani OS from Ubuntu, Fedora, or Arch — A Practical Guide</title>
-      <link>https://blog.shani.dev/post/migrating-to-shani-os/</link>
-      <guid isPermaLink="true">https://blog.shani.dev/post/migrating-to-shani-os/</guid>
-      <description>A workflow-by-workflow migration guide for users coming from traditional mutable Linux distributions. Every pacman, apt, and dnf habit has a clean equivalent on Shani OS — here is the full map.</description>
-      <pubDate>Sun, 19 Apr 2026 00:00:00 GMT</pubDate>
-      <category>Migration</category>
       <author>Shrinivas Kumbhar</author>
     </item>
   </channel>

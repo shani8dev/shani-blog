@@ -16,12 +16,10 @@ author_linkedin: 'https://linkedin.com/in/shrinivasvkumbhar'
 author_github: 'https://github.com/shrinivasvkumbhar'
 author_website: 'https://shani.dev'
 featured: true
-draft: true
+draft: false
 pinned: true
 keywords: 'shanios, immutable linux, atomic updates, rollback, niri, plasma, gnome, chronoa, local ai, zero telemetry, release, stable'
 ---
-
-<!-- PUBLISH GATE: turn draft:false and remove this comment after all three image and ISO promotions pass. Fill the gate table below from the promotion runs. -->
 
 Shanios **2026.12.05** is a refreshed Stable for **Niri, GNOME, and KDE Plasma**. It is the same idea as every Shanios release: an Arch Linux desktop you can update without fearing the update, with three desktop choices and no account, telemetry, or subscription in the way.
 
@@ -67,11 +65,11 @@ Each base image and signed ISO is gated separately. The image gate covers a fres
 
 | Edition | Base image gate | Signed ISO gate |
 |---|---|---|
-| Niri | [Image build](https://github.com/shani8dev/shani-builder/actions/runs/47473999113) | [ISO gate — pending]() |
-| KDE Plasma | [Image build](https://github.com/shani8dev/shani-builder/actions/runs/47473996479) | [ISO gate — pending]() |
-| GNOME | [Image build](https://github.com/shani8dev/shani-builder/actions/runs/47473992040) | [ISO gate — pending]() |
+| Niri | [Image build](https://github.com/shani8dev/shani-builder/actions/runs/47473999113) | [ISO gate](https://github.com/shani8dev/shani-builder/actions/runs/47504865625) |
+| KDE Plasma | [Image build](https://github.com/shani8dev/shani-builder/actions/runs/47473996479) | [ISO gate](https://github.com/shani8dev/shani-builder/actions/runs/47497259422) |
+| GNOME | [Image build](https://github.com/shani8dev/shani-builder/actions/runs/47473992040) | [ISO gate](https://github.com/shani8dev/shani-builder/actions/runs/47497256383) |
 
-<!-- Replace the pending gate links with the promotion job URLs once the three Promote Latest to Stable runs finish. -->
+The Niri ISO gate was retried once after QEMU crashed in the runner; it passed on retry.
 
 ## Download and verify
 

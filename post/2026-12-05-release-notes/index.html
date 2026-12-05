@@ -8,7 +8,7 @@
   <title>Shanios 2026.12.05 Stable: An Update You Can Undo — Shanios Blog</title>
   <meta name="description" id="meta-desc" content="A refreshed Stable for Niri, GNOME, and KDE Plasma — with atomic updates, instant rollback, three desktop choices, a local-first assistant, and zero telemetry.">
   <meta name="author"      content="Shrinivas Vishnu Kumbhar">
-  <meta name="robots"      content="noindex">
+  <meta name="robots"      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical"    id="canonical-url" href="https://blog.shani.dev/post/2026-12-05-release-notes/">
 
   <meta property="og:site_name" id="og-site-name" content="Shanios Blog">
@@ -234,8 +234,7 @@
           <span class="meta-info">Shrinivas Vishnu Kumbhar · 2026-12-05 · 7 min</span>
         </div>
       </header>
-      <div class="post-body"><p>&lt;!-- PUBLISH GATE: turn draft:false and remove this comment after all three image and ISO promotions pass. Fill the gate table below from the promotion runs. --&gt;</p>
-<p>Shanios <strong>2026.12.05</strong> is a refreshed Stable for <strong>Niri, GNOME, and KDE Plasma</strong>. It is the same idea as every Shanios release: an Arch Linux desktop you can update without fearing the update, with three desktop choices and no account, telemetry, or subscription in the way.</p>
+      <div class="post-body"><p>Shanios <strong>2026.12.05</strong> is a refreshed Stable for <strong>Niri, GNOME, and KDE Plasma</strong>. It is the same idea as every Shanios release: an Arch Linux desktop you can update without fearing the update, with three desktop choices and no account, telemetry, or subscription in the way.</p>
 <p>If you last installed on November 29, use the <a href="https://downloads.shani.dev/">downloads page</a> to pick your edition.</p>
 <h2 id="why-shanios">Why Shanios</h2>
 <p><strong>Updates install in a spare slot.</strong> <code>shani-deploy</code> verifies a signed image, writes it to the inactive system slot, and lets you reboot into it when you are ready. Your running system is never touched. If the new slot misbehaves, one command — <code>sudo shani-deploy --rollback</code> — takes you back. If it cannot boot at all, the previous slot takes over automatically.</p>
@@ -262,8 +261,8 @@
 <p>For a closer look at the desktop, see the <a href="/post/2026-11-29-niri-release">Niri desktop tour</a>.</p>
 <h2 id="what-the-release-gates-covered">What the release gates covered</h2>
 <p>Each base image and signed ISO is gated separately. The image gate covers a fresh install and an existing installation, including rollback. The ISO gate covers installing the signed media and booting the installed system, with edition-specific checks.</p>
-<table><thead><tr><th>Edition</th><th>Base image gate</th><th>Signed ISO gate</th></tr></thead><tbody><tr><td>Niri</td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47473999113">Image build</a></td><td>[ISO gate — pending]()</td></tr><tr><td>KDE Plasma</td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47473996479">Image build</a></td><td>[ISO gate — pending]()</td></tr><tr><td>GNOME</td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47473992040">Image build</a></td><td>[ISO gate — pending]()</td></tr></tbody></table>
-<p>&lt;!-- Replace the pending gate links with the promotion job URLs once the three Promote Latest to Stable runs finish. --&gt;</p>
+<table><thead><tr><th>Edition</th><th>Base image gate</th><th>Signed ISO gate</th></tr></thead><tbody><tr><td>Niri</td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47473999113">Image build</a></td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47504865625">ISO gate</a></td></tr><tr><td>KDE Plasma</td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47473996479">Image build</a></td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47497259422">ISO gate</a></td></tr><tr><td>GNOME</td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47473992040">Image build</a></td><td><a href="https://github.com/shani8dev/shani-builder/actions/runs/47497256383">ISO gate</a></td></tr></tbody></table>
+<p>The Niri ISO gate was retried once after QEMU crashed in the runner; it passed on retry.</p>
 <h2 id="download-and-verify">Download and verify</h2>
 <p>Download the ISO, its <code>.sha256</code> checksum, and its <code>.asc</code> signature from the <a href="https://downloads.shani.dev/">downloads page</a>. Save them together. For the December 5 Niri ISO:</p>
 <pre><code class="language-bash">iso='signed_shanios-niri-2026.12.05-x86_64.iso'

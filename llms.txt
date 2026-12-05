@@ -85,6 +85,7 @@ All posts are also available as full-content HTML at https://blog.shani.dev/post
 
 ## Release
 
+- [Shanios 2026.12.05 Stable: An Update You Can Undo](https://blog.shani.dev/post/2026-12-05-release-notes/): A refreshed Stable for Niri, GNOME, and KDE Plasma — with atomic updates, instant rollback, three desktop choices, a local-first assistant, and zero telemetry.
 - [Shanios November release: Shani Shell on Niri](https://blog.shani.dev/post/2026-11-29-niri-release/): See Shani Shell’s Quick Settings sidebar, Layout Switcher, Ring, and on-screen keyboard on desktop and phone-sized screens. Includes a first-boot capture from the November 29 Niri ISO.
 - [Shanios Gets a Third Desktop: The COSMIC Edition](https://blog.shani.dev/post/shani-os-cosmic-edition/): Shanios is adding a COSMIC desktop edition alongside the existing GNOME and KDE Plasma options. COSMIC is System76's new desktop environment…
 - [Shani OS 2026.04.15 — Release Notes](https://blog.shani.dev/post/2026-04-15-release-notes/): The April 2026 stable release: fixed UEFI installer, improved shani-deploy reliability, refreshed GNOME 50 and KDE Plasma 6 ISOs, and a full package manifest.
